@@ -1,7 +1,7 @@
 {
   "name": "deepseek-chan-sleep-shutdown",
-  "version": "0.2.1",
-  "description": "Night & moon themed shutdown plugin for DeepSeek Harness — a sleepy DeepSeek-chan whale mascot button. 深夜月亮主题：鲸鱼娘睡觉形象按钮，任务完成后自动关机（可拖动、自动避让、倒计时可取消）。",
+  "version": "0.2.2",
+  "description": "任务完成后自动关机（Windows），支持取消倒计时和深浅主题。 Shut down Windows after DeepSeek Harness tasks finish, with a cancellable countdown.",
   "main": "index.js",
   "files": [
     "index.js",
@@ -10,7 +10,8 @@
     "assets/mascot-awake.webp",
     "LICENSE",
     "README.md",
-    "README.en.md"
+    "README.en.md",
+    "docs/preview.webp"
   ],
   "keywords": [
     "dsh",
